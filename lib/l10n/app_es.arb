@@ -1,0 +1,29 @@
+{
+  "@@locale": "es",
+  "appTitle": "Ejemplo de internacionalización",
+  "screenTitle": "Carrito localizado",
+  "cartHeading": "Productos del carrito",
+  "cartDescription": "Incrementa o decrementa la cantidad para ver cómo cambia el plural.",
+  "productsCount": "{count, plural, =0{No hay productos en el carrito} =1{Hay 1 producto en el carrito} other{Hay {count} productos en el carrito}}",
+  "@productsCount": {
+    "description": "Texto que muestra cuántos productos hay en el carrito.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "decrease": "Reduce",
+  "increase": "Añade",
+  "unitPrice": "Precio unitario",
+  "totalPrice": "Total",
+  "today": "Fecha del pedido",
+  "flutterTextsHeading": "Textos internos de Flutter",
+  "flutterTextsDescription": "Estos textos vienen de MaterialLocalizations, no de nuestros ficheros ARB.",
+  "okLabel": "Etiqueta OK",
+  "cancelLabel": "Etiqueta de cancelación",
+  "openDatePicker": "Abre el selector de fecha",
+  "selectedDate": "Fecha seleccionada",
+  "noDateSelected": "No se ha seleccionado ninguna fecha",
+  "reset": "Reinicia"
+}

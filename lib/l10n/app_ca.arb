@@ -1,0 +1,29 @@
+{
+  "@@locale": "ca",
+  "appTitle": "Exemple d'internacionalització",
+  "screenTitle": "Carret localitzat",
+  "cartHeading": "Productes del carret",
+  "cartDescription": "Incrementa o decrementa la quantitat per veure com canvia el plural.",
+  "productsCount": "{count, plural, =0{No hi ha productes al carret} =1{Hi ha 1 producte al carret} other{Hi ha {count} productes al carret}}",
+  "@productsCount": {
+    "description": "Text que mostra quants productes hi ha al carret.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "decrease": "Redueix",
+  "increase": "Afig",
+  "unitPrice": "Preu unitari",
+  "totalPrice": "Total",
+  "today": "Data de la comanda",
+  "flutterTextsHeading": "Textos interns de Flutter",
+  "flutterTextsDescription": "Aquests textos venen de MaterialLocalizations, no dels nostres fitxers ARB.",
+  "okLabel": "Etiqueta OK",
+  "cancelLabel": "Etiqueta de cancel·lació",
+  "openDatePicker": "Obri el selector de data",
+  "selectedDate": "Data seleccionada",
+  "noDateSelected": "No s'ha seleccionat cap data",
+  "reset": "Reinicia"
+}

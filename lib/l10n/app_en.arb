@@ -1,0 +1,29 @@
+{
+  "@@locale": "en",
+  "appTitle": "Internationalization example",
+  "screenTitle": "Localized cart",
+  "cartHeading": "Cart products",
+  "cartDescription": "Increase or decrease the quantity to see how the plural changes.",
+  "productsCount": "{count, plural, =0{There are no products in the cart} =1{There is 1 product in the cart} other{There are {count} products in the cart}}",
+  "@productsCount": {
+    "description": "Text that shows how many products are in the cart.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "decrease": "Decrease",
+  "increase": "Add",
+  "unitPrice": "Unit price",
+  "totalPrice": "Total",
+  "today": "Order date",
+  "flutterTextsHeading": "Flutter internal texts",
+  "flutterTextsDescription": "These texts come from MaterialLocalizations, not from our ARB files.",
+  "okLabel": "OK label",
+  "cancelLabel": "Cancel label",
+  "openDatePicker": "Open date picker",
+  "selectedDate": "Selected date",
+  "noDateSelected": "No date selected",
+  "reset": "Reset"
+}
